@@ -1,4 +1,4 @@
-Certainly! Let's dive into the world of **PokerBo**, a fascinating casino table game that combines elements of poker and sic bo. In PokerBo, players try to predict the five-card hand that the dealer will draw. If you're intrigued by this unique fusion of games, read on for a comprehensive guide on how to play PokerBo.
+Let's dive into the world of **PokerBo**, a fascinating casino table game that combines elements of poker and sic bo. In PokerBo, players try to predict the five-card hand that the dealer will draw. If you're intrigued by this unique fusion of games, read on for a comprehensive guide on how to play PokerBo.
 
 Created by Club Gaming Pty Ltd, PokerBo used to be a popular table game at Crown Casino in Melbourne, Australia. The physical PokerBo table was removed from Crown in 2021.
 
